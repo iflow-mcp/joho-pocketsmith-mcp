@@ -56,7 +56,7 @@ export class PocketSmithService {
 
   async getCurrentUser(context: RequestContext) {
     logger.debug('Fetching current user', context);
-    const { data, error } = await this.client.GET('/me');
+    const { data, error } = await this.client.GET('/me', { params: {} });
     
     if (error) {
       throw new McpError(
@@ -570,7 +570,7 @@ export class PocketSmithService {
 
   async getCurrencies(context: RequestContext) {
     logger.debug('Fetching currencies', context);
-    const { data, error } = await this.client.GET('/currencies');
+    const { data, error } = await this.client.GET('/currencies', { params: {} });
     
     if (error) {
       throw new McpError(

@@ -1,5 +1,5 @@
 {
-  "name": "pocketsmith-mcp",
+  "name": "@iflow-mcp/joho-pocketsmith-mcp",
   "version": "0.1.1-pre.1",
   "description": "MCP server for managing budgets via PocketSmith API",
   "main": "dist/index.js",
@@ -7,7 +7,7 @@
     "dist"
   ],
   "bin": {
-    "pocketsmith-mcp": "dist/index.js"
+    "iflow-mcp_joho-pocketsmith-mcp": "dist/index.js"
   },
   "exports": "./dist/index.js",
   "types": "dist/index.d.ts",
